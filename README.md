@@ -5,13 +5,30 @@ side by side in one timeline.
 
 ## Download
 
-**[Download LPlayer for Windows](https://github.com/All-Angles/lplayer/releases/latest/download/LPlayer-windows-x64.zip)**
-(64-bit Windows 10 or 11)
+| | |
+|---|---|
+| **Windows** (64-bit Windows 10 or 11) | **[LPlayer-windows-x64.zip](https://github.com/All-Angles/lplayer/releases/latest/download/LPlayer-windows-x64.zip)** |
+| **Mac with Apple silicon** (M1 or later) | **[LPlayer-mac-arm64.dmg](https://github.com/All-Angles/lplayer/releases/latest/download/LPlayer-mac-arm64.dmg)** |
+| **Mac with Intel** | **[LPlayer-mac-x64.dmg](https://github.com/All-Angles/lplayer/releases/latest/download/LPlayer-mac-x64.dmg)** |
+
+Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M…" means Apple
+silicon, "Processor: … Intel" means Intel.
+
+### Windows
 
 Unzip it anywhere and run `LPlayer.exe`. Nothing to install.
 
 Windows may show "Windows protected your PC" the first time, because LPlayer isn't code-signed
 yet. Click **More info**, then **Run anyway**.
+
+### Mac
+
+Open the `.dmg` and drag **LPlayer** into **Applications**.
+
+LPlayer isn't notarised by Apple yet, so the first time you open it macOS says it can't check
+the app. Close that message, then open **System Settings → Privacy & Security**, scroll down
+and click **Open Anyway** next to LPlayer. On older macOS versions you can instead Control-click
+LPlayer in Applications and choose **Open**. You only need to do this once.
 
 All versions and their notes are on the [Releases page](https://github.com/All-Angles/lplayer/releases).
 
