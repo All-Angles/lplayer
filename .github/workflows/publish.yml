@@ -1,0 +1,32 @@
+# Publishes a release from files pushed to a branch named upload/<version>:
+# everything in its upload/ folder becomes a download, release-notes.md becomes the notes.
+# The release is made by this workflow, so it shows as published by github-actions.
+# The upload branch is deleted afterwards.
+name: Publish release
+
+on:
+  push:
+    branches: ["upload/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#upload/}"
+          gh release create "v$version" upload/* \
+            --title "LPlayer $version" \
+            --notes-file release-notes.md \
+            --target main \
+            --latest
+
+      - name: Remove the upload branch
+        run: git push origin --delete "$GITHUB_REF_NAME"
