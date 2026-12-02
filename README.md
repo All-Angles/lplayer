@@ -11,7 +11,7 @@ side by side in one timeline.
 | **Mac with Apple silicon** (M1 or later) | **[LPlayer-mac-arm64.dmg](https://github.com/All-Angles/lplayer/releases/download/v0.14.0/LPlayer-mac-arm64.dmg)** (0.14.0) |
 | **Mac with Intel** | **[LPlayer-mac-x64.dmg](https://github.com/All-Angles/lplayer/releases/download/v0.14.0/LPlayer-mac-x64.dmg)** (0.14.0) |
 
-The Mac version of 0.15.0 is coming soon; until then the Mac links give 0.14.0.
+The Mac version of 0.15 is coming soon; until then the Mac links give 0.14.0.
 
 Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M…" means Apple
 silicon, "Processor: … Intel" means Intel.
