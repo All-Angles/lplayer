@@ -60,8 +60,8 @@ account and nothing to pay. LPlayer itself is closed source; please link people 
 rather than sharing copies.
 
 LPlayer works offline and has no telemetry. It only goes online to fetch its news cards about
-other All Angles products and, when you ask, to check for updates (see section 7 of the
-licence).
+other All Angles products and to check for updates (once a day, which you can turn off in
+Preferences); see section 7 of the licence.
 
 LPlayer uses FFmpeg under the LGPL and other open-source components under their own licences;
 these are in the download (`FFmpeg-LICENSE.txt`, `THIRD-PARTY-NOTICES.txt`). The FFmpeg source

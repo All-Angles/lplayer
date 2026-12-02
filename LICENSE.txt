@@ -1,5 +1,5 @@
 LPlayer Licence
-Version 1.0, 2 December 2026
+Version 1.1, 2 December 2026
 
 LPlayer is made by All Angles Limited ("All Angles", "we", "us", "our"), a company registered
 in England and Wales with company number 17030704, whose registered office is at 20 Wenlock
@@ -146,8 +146,10 @@ it for yourself only.
             a file-sharing service (currently Dropbox), when it starts. It keeps a copy on
             your computer so that the cards can still be shown offline. Clicking a card opens
             its web page in your web browser; and
-       (ii) check whether a newer version of LPlayer is available, from GitHub, when you ask
-            it to (Help > Check for updates).
+       (ii) check whether a newer version of LPlayer is available, from GitHub, about once a
+            day unless you turn this off (View > Preferences > Updates), and whenever you ask
+            it to (Help > Check for updates). Nothing is downloaded or installed unless you
+            choose to download a new version.
 
    (b) These requests include LPlayer's version number. They don't include your name, account
        details, files, information about your files, or how you use LPlayer. As with any
@@ -155,11 +157,11 @@ it for yourself only.
        internet (IP) address and handles it under its own privacy policy. We don't collect or
        store it.
 
-   (c) LPlayer keeps its settings, recent-files list and cached cards only on your computer.
+   (c) LPlayer keeps its settings (including when it last checked for updates), recent-files
+       list and cached cards only on your computer.
 
    (d) If a later version of LPlayer connects to the internet in any other way (for example
-       to check for or install updates automatically), we will describe that in that
-       version's licence.
+       to install updates automatically), we will describe that in that version's licence.
 
 
 8. Updates, support and the future
