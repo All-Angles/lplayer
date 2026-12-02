@@ -1,0 +1,289 @@
+LPlayer Licence
+Version 1.0, 2 December 2026
+
+LPlayer is made by All Angles Limited ("All Angles", "we", "us", "our"), a company registered
+in England and Wales with company number 17030704, whose registered office is at 20 Wenlock
+Road, London, England, N1 7GU.
+
+This licence is a legal agreement between you and All Angles. By installing, copying or using
+LPlayer you agree to it. If you don't agree, don't install, copy or use LPlayer.
+
+If you accept this licence for an organisation, you confirm that you are authorised to do so,
+and "you" then means that organisation as well as you. If you are not authorised, you accept
+it for yourself only.
+
+
+1. Meanings
+
+   In this licence:
+
+   "LPlayer" means the LPlayer software that this licence comes with, and any update to it
+   that we release without a licence of its own, including its installer, documentation and
+   the other files that come with it, but not the Third-Party Components.
+
+   "Third-Party Components" means software owned by other people that is included with
+   LPlayer under their own licences, as listed in THIRD-PARTY-NOTICES.txt and
+   FFmpeg-LICENSE.txt in the download.
+
+   "Organisation" means any company, partnership, studio, school, university, charity,
+   government body or other organisation, together with its Group Companies.
+
+   "Group Company" means any entity that controls, is controlled by, or is under common
+   control with an organisation, for as long as that control lasts.
+
+   "Authorised Users" means an organisation's employees, officers, freelancers, contractors
+   and (for an educational organisation) students, each only while using LPlayer for the
+   organisation's purposes.
+
+   "Consumer" means an individual using LPlayer wholly or mainly for purposes outside their
+   trade, business, craft or profession.
+
+   Headings are for convenience only and don't affect the meaning of this licence. "Including"
+   and similar words give examples and don't limit what comes before them. "In writing"
+   includes email. Each lettered part of a section (for example section 10(b)) is a separate
+   term.
+
+
+2. What you may do
+
+   (a) We give you a free, worldwide, non-exclusive, non-transferable licence to install and
+       use LPlayer for any lawful purpose, personal or commercial (including paid work for
+       clients), on any number of computers, including servers, virtual machines and cloud
+       computers under your control. There is nothing to pay and no account to create. The
+       licence continues until it ends under section 11.
+
+   (b) An organisation may install LPlayer on any of its computers, deploy it to them by any
+       means (including shared network folders, disk images, containers and software
+       management systems), and let its Authorised Users use it on the organisation's
+       computers or their own. The organisation is responsible for its Authorised Users
+       keeping to this licence.
+
+   (c) You may make copies of LPlayer for backup, archive and the deployment described above.
+       Every copy is covered by this licence.
+
+   (d) You may freely publish screenshots and recordings of LPlayer, show it in tutorials,
+       reviews and client sessions (including by screen sharing), and publish comparisons
+       and benchmarks of it.
+
+
+3. Your work
+
+   (a) We claim no rights in the files you open, view, grade, annotate or render with
+       LPlayer, or in anything you make with it.
+
+   (b) LPlayer does not send your files, their contents or information about them to us or
+       to anyone else.
+
+   (c) You are responsible for having the rights you need in the files you use with LPlayer.
+
+
+4. What you may not do
+
+   Unless we agree otherwise in writing, and except as section 6 allows, you may not:
+
+   (a) sell, rent, lease, lend or sublicense LPlayer, or charge anyone for it;
+
+   (b) publish, distribute or make LPlayer, or any part of it, available to anyone other
+       than you and (for an organisation) your Authorised Users, for example on a website,
+       file-sharing service or app store, bundled with other software or hardware, or as a
+       hosted or remote service for others to use. Point people to the official download
+       page instead (currently https://github.com/All-Angles/lplayer/releases), so that they
+       get a genuine, up-to-date copy;
+
+   (c) modify, adapt or translate LPlayer, or create works based on it;
+
+   (d) remove, hide or change any copyright, licence or trade mark notice in LPlayer;
+
+   (e) reverse engineer, decompile or disassemble LPlayer, except to the extent the law that
+       applies to you permits this whatever a licence says (in the UK, for example, sections
+       50B and 296A of the Copyright, Designs and Patents Act 1988);
+
+   (f) use, export or re-export LPlayer in breach of any law, including export control and
+       sanctions laws that apply to you or to us.
+
+
+5. Ownership, names and feedback
+
+   (a) LPlayer is licensed, not sold. All Angles and its licensors keep all rights in
+       LPlayer, including copyright and other intellectual property rights. We give you no
+       rights except those this licence states.
+
+   (b) "LPlayer" and "All Angles" are our names and trade marks. This licence gives you no
+       right to use them, except to say truthfully that you use LPlayer. Other names of
+       products, formats and standards in LPlayer belong to their owners and are used only to
+       describe what LPlayer works with.
+
+   (c) If you send us suggestions or feedback about LPlayer, we may use them freely, without
+       paying or crediting you. You don't have to send us any.
+
+
+6. Third-party components, formats and patents
+
+   (a) Your rights to each Third-Party Component come from its own licence. Nothing in this
+       licence limits those rights, and where this licence and a Third-Party Component's
+       licence conflict, that component's licence applies to that component.
+
+   (b) LPlayer uses the FFmpeg libraries under the GNU Lesser General Public License (the
+       "LGPL"), version 3 or later, or version 2.1 or later, as stated in FFmpeg-LICENSE.txt
+       in the download. Despite section 4(c) and 4(e), and to the extent the LGPL
+       requires, you may modify LPlayer for your own use, including by replacing the FFmpeg
+       libraries with modified versions, and you may reverse engineer LPlayer to debug such
+       modifications. The source code for the FFmpeg libraries included with LPlayer is
+       available from the same place as LPlayer (the release it was downloaded from) and,
+       for at least three years after we release that version, from us on request.
+
+   (c) Some video and audio formats are covered by patents owned by other people. Neither
+       this licence nor the FFmpeg licence gives you any licence under those patents. If your
+       use of LPlayer needs one, getting it is your responsibility.
+
+
+7. Internet connections and privacy
+
+   (a) LPlayer works offline. It has no accounts, telemetry, analytics or tracking. It
+       connects to the internet only to:
+
+       (i)  download the small cards it shows about other All Angles products and news, from
+            a file-sharing service (currently Dropbox), when it starts. It keeps a copy on
+            your computer so that the cards can still be shown offline. Clicking a card opens
+            its web page in your web browser; and
+       (ii) check whether a newer version of LPlayer is available, from GitHub, when you ask
+            it to (Help > Check for updates).
+
+   (b) These requests include LPlayer's version number. They don't include your name, account
+       details, files, information about your files, or how you use LPlayer. As with any
+       internet request, the service that answers (Dropbox or GitHub) sees your computer's
+       internet (IP) address and handles it under its own privacy policy. We don't collect or
+       store it.
+
+   (c) LPlayer keeps its settings, recent-files list and cached cards only on your computer.
+
+   (d) If a later version of LPlayer connects to the internet in any other way (for example
+       to check for or install updates automatically), we will describe that in that
+       version's licence.
+
+
+8. Updates, support and the future
+
+   (a) We may release updates, change LPlayer, or stop developing or distributing it, at any
+       time. We don't have to provide support, updates or fixes.
+
+   (b) An update that comes with its own licence is covered by that licence, not this one.
+       This licence continues to apply to the versions it came with, including if we stop
+       distributing LPlayer or start charging for later versions or for other products.
+
+
+9. No warranty
+
+   (a) LPlayer is free and is provided "as is" and "as available". To the fullest extent the
+       law allows, we give no warranties, guarantees or representations of any kind, express
+       or implied, including that LPlayer is of satisfactory quality, fit for any particular
+       purpose, accurate, free of errors or defects, or will run without interruption, and
+       we exclude all warranties, conditions and other terms that would otherwise be implied
+       by statute, common law or otherwise.
+
+   (b) LPlayer is not a certified reference for colour, image or sound. Check work that
+       matters on calibrated equipment and in the software or system it is delivered to.
+
+   (c) LPlayer is not designed for, and you must not rely on it for, any use where its
+       failure could lead to death, personal injury, or serious physical or environmental
+       damage.
+
+   (d) You are responsible for choosing LPlayer for your needs, for checking your work, and
+       for keeping backups of your files.
+
+
+10. Limits on our liability
+
+   (a) Nothing in this licence limits or excludes any liability for death or personal injury
+       caused by negligence, for fraud or fraudulent misrepresentation, or any other
+       liability that cannot be limited or excluded under the law that applies.
+
+   (b) Subject to section 10(a), we are not liable for any loss of profit, revenue, business,
+       contracts, goodwill or anticipated savings, for any loss or corruption of data or
+       files, or for any indirect, special or consequential loss, in each case arising from
+       or in connection with LPlayer or this licence, however it is caused.
+
+   (c) Subject to section 10(a), and because LPlayer is free, our total liability to you for
+       everything arising from or in connection with LPlayer or this licence, whether in
+       contract, tort (including negligence), breach of statutory duty or otherwise, is
+       limited to £50 (fifty pounds sterling) in total.
+
+   (d) If you are a Consumer, you have legal rights in the country where you live that this
+       licence does not affect, and sections 9 and 10 apply only as far as those rights
+       allow.
+
+
+11. Ending this licence
+
+   (a) This licence ends automatically if you breach section 4(a) or 4(b).
+
+   (b) If you breach any other part of this licence, we may end it by telling you in
+       writing. If the breach can be put right, the licence ends only if you haven't put it
+       right within 30 days of our telling you.
+
+   (c) You may end this licence at any time by deleting all your copies of LPlayer.
+
+   (d) When this licence ends, your right to use LPlayer stops, and you must stop using it
+       and delete all your copies. For an organisation, this applies to all its Authorised
+       Users.
+
+   (e) Sections 1, 3, 5, 6, 9, 10, 11 and 12, and any rights and remedies that arose before
+       the licence ended, continue after it ends.
+
+
+12. General
+
+   (a) Whole agreement. This licence is the whole agreement between you and us about LPlayer
+       and replaces anything said or written before. Descriptions of LPlayer on our download
+       page, in its documentation or elsewhere are not promises or warranties. If you have a
+       separate agreement with us about LPlayer that we have signed, it applies where it
+       differs from this licence. Nothing in this section limits liability for fraud.
+
+   (b) Changes. We may publish new versions of this licence. A new version applies to the
+       versions of LPlayer it comes with, and to any earlier version only if you agree.
+
+   (c) Invalid parts. If a court decides that any part of this licence is invalid or can't
+       be enforced, that part is treated as removed to the smallest extent needed, and the
+       rest of the licence still applies.
+
+   (d) No waiver. If we don't enforce a part of this licence straight away, or in one case,
+       we can still enforce it later or in another case.
+
+   (e) Transfer. You may not transfer this licence or any of your rights under it. We may
+       transfer our rights and obligations under it to another organisation, for example a
+       Group Company or a buyer of LPlayer, and this won't reduce your rights under it.
+
+   (f) Third parties. Only you and we have rights under this licence. No one else may
+       enforce it under the Contracts (Rights of Third Parties) Act 1999 or otherwise.
+
+   (g) Our relationship. Nothing in this licence makes either of us the partner, agent,
+       employee or joint venturer of the other.
+
+   (h) Events outside our control. We are not responsible for any failure or delay caused by
+       events outside our reasonable control.
+
+   (i) US government users. LPlayer is "commercial computer software" and "commercial
+       computer software documentation" as those terms are used in 48 C.F.R. 12.212 and
+       48 C.F.R. 227.7202, and US government users receive only the rights in this licence.
+
+   (j) Language. This licence is in English. If it is translated, the English version
+       applies.
+
+   (k) Notices. Send notices about this licence to info@allangleslimited.com. We may send
+       notices to you at any email address you have used to contact us, or, if we have
+       none, by publishing them on the official download page.
+
+   (l) Law and courts. This licence, and any dispute or claim (including non-contractual
+       disputes or claims) arising from or in connection with it or LPlayer, is governed by
+       the law of England and Wales. The courts of England and Wales have exclusive
+       jurisdiction over any such dispute or claim, except that:
+
+       (i)  if you are a Consumer, you may also bring a claim in the courts of the part of
+            the UK, or the country, where you live, where the law there gives you that
+            right; and
+       (ii) we may apply to any court for an injunction or other urgent remedy to protect our
+            intellectual property.
+
+   (m) Contact. Questions about this licence, requests to use LPlayer in ways it doesn't
+       cover (for example distributing it), and reports of security problems go to:
+       info@allangleslimited.com.
