@@ -3,6 +3,8 @@
 A fast viewer for VFX and animation work: image sequences, video, audio and 3D scenes,
 side by side in one timeline.
 
+**Free, with All Angles adverts.**
+
 ## Download
 
 | | |
