@@ -10,8 +10,10 @@ side by side in one timeline.
 | | |
 |---|---|
 | **Windows** (64-bit Windows 10 or 11) | **[LPlayer-windows-x64.zip](https://github.com/All-Angles/lplayer/releases/latest/download/LPlayer-windows-x64.zip)** |
-| **Mac with Apple silicon** (M1 or later) | **[LPlayer-mac-arm64.dmg](https://github.com/All-Angles/lplayer/releases/latest/download/LPlayer-mac-arm64.dmg)** |
-| **Mac with Intel** | **[LPlayer-mac-x64.dmg](https://github.com/All-Angles/lplayer/releases/latest/download/LPlayer-mac-x64.dmg)** |
+| **Mac with Apple silicon** (M1 or later) | **[LPlayer-mac-arm64.dmg](https://github.com/All-Angles/lplayer/releases/download/v0.17.0/LPlayer-mac-arm64.dmg)** (0.17.0) |
+| **Mac with Intel** | **[LPlayer-mac-x64.dmg](https://github.com/All-Angles/lplayer/releases/download/v0.17.0/LPlayer-mac-x64.dmg)** (0.17.0) |
+
+The Mac version of 0.18 is coming soon; until then the Mac links give 0.17.0.
 
 Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M…" means Apple
 silicon, "Processor: … Intel" means Intel.
@@ -40,6 +42,7 @@ All versions and their notes are on the [Releases page](https://github.com/All-A
 - **Video:** MOV, MP4, MXF, MKV, AVI and more (ProRes, DNxHD, H.264, H.265, AV1…), with sound
 - **Audio:** WAV, MP3, FLAC, AAC and more, alone or under pictures
 - **3D:** USD, FBX, glTF, Alembic, OBJ, STL, with animation, skinning and textures; OpenVDB smoke and fire
+- **Particles:** Houdini `.bgeo` / `.bgeo.sc` and Krakatoa PRT caches, with their colour and size
 
 ## What you can do
 
@@ -49,7 +52,7 @@ All versions and their notes are on the [Releases page](https://github.com/All-A
 - OpenColorIO colour management: the built-in ACES configs or your studio's own `config.ocio`
 - Draw notes on frames
 - Browse a USD file's objects, hide or solo them, and light models with HDRIs
-- Render out to MP4, ProRes or PNG sequences
+- Render out to MP4, ProRes or PNG sequences, or just the sound as WAV or MP3
 - Save everything as a project
 
 ## Licence
@@ -65,6 +68,6 @@ Preferences); see section 7 of the licence.
 
 LPlayer uses FFmpeg under the LGPL and other open-source components under their own licences;
 these are in the download (`FFmpeg-LICENSE.txt`, `THIRD-PARTY-NOTICES.txt`). The FFmpeg source
-code for each version is attached to that version's release.
+code for each version (and the LAME source, used for MP3 on Mac) is attached to that version's release.
 
 Questions about the licence: info@allangleslimited.com
